@@ -21,6 +21,6 @@
     "eslint-config-animoto": "https://github.com/animoto/eslint-config-animoto/tarball/v4.1.0"
   },
   "dependencies": {
-    "lodash.template": "4.4.0"
+    "lodash.template": "4.18.1"
   }
 }
